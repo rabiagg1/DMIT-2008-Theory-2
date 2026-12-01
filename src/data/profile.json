@@ -32,19 +32,9 @@
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
         "url": "https://github.com/rabiagg1/DMIT-2008-Theory-2"
-      },
-      {
-        "ariaLabel": "linkedin profile",
-        "screenReaderLabel": "Linkedin Profile",
-        "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
       }
+     
+    
     ],
     "supportLink": {
       "url": "https://ko-fi.com/M4M71O34X",
@@ -79,7 +69,7 @@
     "socialsTitle": "Socials",
     "socialLinks": [
       {
-        "label": "Linkedin",
+        "label": "GitHub",
         "url": "git add src/data/profile.json package.json package-lock.json"
       },
       {
