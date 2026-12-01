@@ -53,13 +53,13 @@
     },
     "image": {
       "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "alt": "Profile avatar"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Rabia, a software development student in Nait Edmonton.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "intro": "Hi, I'm Rabia, a software development student at NAIT in Edmonton.",
+    "toolsIntro": "My primary tools of choice include:",
     "tools": [
       "JavaScript",
       "React",
@@ -69,7 +69,7 @@
       "C#",
       "SQL"
     ],
-    "passion": "Im passionate about programming, learning new skills and solving",
+    "passion": "Im passionate about programming, learning new skills and solving problems",
   "approach": "My goal is to improve my programming skills and create user-friendly applications."  },
   "contacts": {
     "title": "Let's start working together!",
