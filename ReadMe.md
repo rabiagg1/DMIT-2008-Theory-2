@@ -1,6 +1,9 @@
 # Theory 2
 
 > Student Name: Rabia Gulluk
+GitHub Username: rabiagg1
+Live Website: https://rabiagg1.netlify.app
+
 
 ![Website Screenshot](./docs/images/screenshot.png)
 
